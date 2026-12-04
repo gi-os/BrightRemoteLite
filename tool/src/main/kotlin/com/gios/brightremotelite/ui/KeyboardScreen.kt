@@ -72,6 +72,7 @@ class KeyboardScreen(sealedActivity: SealedLightActivity) : SimpleLightScreen<Un
                 modifier = Modifier.background(LightThemeTokens.colors.background),
                 submitLabel = "SEND",
                 singleLine = true,
+                autoCapitalize = false, // SDK 0.3.0 capitalizes by default
                 rightBottomBarItem = LightBarButton.Text(text = "SET", onClick = {
                     send(text.text.toString(), replace = true)
                 }),
